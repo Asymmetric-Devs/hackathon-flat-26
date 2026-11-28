@@ -142,10 +142,18 @@ if (want('landing') || want('pregunta') || want('como') || want('cuotas') || wan
   await ctx.close()
 }
 
-// 3. Publicar una obra (/#/publicar)
+// 3. Publicar una obra (/#/publicar) — seleccionar obra de ejemplo para que la vista previa cobre vida
 if (want('publicar')) {
   const { ctx, page } = await newPage(1920, 1080, 1.5)
   await page.goto(APP + '/#/publicar', { waitUntil: 'networkidle' })
+  await page.waitForTimeout(800)
+  await page.evaluate(() => {
+    const sel = document.querySelector('select')
+    if (sel && sel.options.length > 1) {
+      sel.selectedIndex = 1
+      sel.dispatchEvent(new Event('change', { bubbles: true }))
+    }
+  })
   await page.waitForTimeout(1000)
   await page.screenshot({ path: `${OUT}publicar.png` })
   console.log('  [still] publicar.png')

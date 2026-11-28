@@ -509,3 +509,71 @@ export const AudioWave: React.FC<{ bars?: number; color?: string }> = ({ bars = 
     </div>
   )
 }
+
+/** Escenario elevado con entrada 3D en perspectiva (estilo cinematográfico limpio). */
+export const Stage3D: React.FC<{
+  width: number
+  left: number
+  top: number
+  at?: number
+  fromRight?: boolean
+  children: React.ReactNode
+}> = ({ width, left, top, at = 0, fromRight = true, children }) => {
+  const f = useCurrentFrame()
+  const s = pop(f, at, 17, 0.85)
+  const h = Math.round((width * 9) / 16)
+  const dir = fromRight ? 1 : -1
+  return (
+    <div style={{ position: 'absolute', left, top, perspective: 2200 }}>
+      <div
+        style={{
+          width,
+          height: h,
+          borderRadius: 22,
+          overflow: 'hidden',
+          background: C.papel,
+          boxShadow: '0 44px 96px -36px rgba(13,16,36,0.45), 0 0 0 1px rgba(13,16,36,0.09)',
+          transform: `translateX(${(1 - s) * 240 * dir}px) rotateY(${(1 - s) * -18 * dir}deg) rotateX(${(1 - s) * 5}deg)`,
+          transformOrigin: fromRight ? 'left center' : 'right center',
+          opacity: interpolate(s, [0, 0.3], [0, 1], clamp),
+          position: 'relative',
+        }}
+      >
+        {children}
+      </div>
+    </div>
+  )
+}
+
+/** Cursor animado con onda suave al hacer clic. */
+export const Cursor: React.FC<{ path: [number, number, number][]; clickAt?: number }> = ({ path, clickAt }) => {
+  const f = useCurrentFrame()
+  const fr = path.map((p) => p[0])
+  const x = interpolate(f, fr, path.map((p) => p[1]), { ...clamp, easing: EASE_IO })
+  const y = interpolate(f, fr, path.map((p) => p[2]), { ...clamp, easing: EASE_IO })
+  const op = interpolate(f, [fr[0], fr[0] + 6], [0, 1], clamp)
+  const c = clickAt === undefined ? 0 : ramp(f, clickAt, clickAt + 16)
+  const press = clickAt === undefined ? 1 : interpolate(f, [clickAt - 3, clickAt, clickAt + 5], [1, 0.85, 1], clamp)
+  return (
+    <div style={{ position: 'absolute', left: x, top: y, opacity: op, pointerEvents: 'none', zIndex: 40 }}>
+      {clickAt !== undefined && f >= clickAt ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: -36,
+            top: -36,
+            width: 72,
+            height: 72,
+            borderRadius: 99,
+            border: `3px solid ${C.ac}`,
+            opacity: 1 - c,
+            transform: `scale(${0.3 + c * 0.9})`,
+          }}
+        />
+      ) : null}
+      <svg width="34" height="42" viewBox="0 0 19 23" style={{ transform: `scale(${press})`, transformOrigin: '0 0', filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.28))' }}>
+        <path d="M1 1 L1 18.5 L5.6 14.6 L8.6 21.4 L11.6 20.1 L8.7 13.4 L14.8 13.4 Z" fill="#111" stroke="#fff" strokeWidth="1.4" strokeLinejoin="round" />
+      </svg>
+    </div>
+  )
+}

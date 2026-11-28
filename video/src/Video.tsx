@@ -8,21 +8,22 @@ import { LineaPlan, Plan, XF } from './timing'
 
 loadFonts()
 
-/** Transición ágil con corte cinético + barrido lateral rápido (8 frames). */
-const Shell: React.FC<{ len: number; first: boolean; last: boolean; children: React.ReactNode }> = ({
-  len,
-  first,
-  last,
-  children,
-}) => {
+/** Transición limpia tipo cortina clip-path (nunca desplaza dos copias del mismo video). */
+const Shell: React.FC<{
+  len: number
+  seamlessIn: boolean
+  seamlessOut: boolean
+  children: React.ReactNode
+}> = ({ len, seamlessIn, seamlessOut, children }) => {
   const f = useCurrentFrame()
-  const e = first ? 1 : ramp(f, 0, XF)
-  const x = last ? 0 : ramp(f, len - XF, len)
+  const e = seamlessIn ? 1 : ramp(f, 0, XF)
+  const x = seamlessOut ? 0 : ramp(f, len - XF, len)
+  const clipRight = (1 - e) * 100
   return (
     <AbsoluteFill
       style={{
-        opacity: Math.min(e, 1 - x),
-        transform: `translateX(${(1 - e) * 80 - x * 80}px) scale(${0.97 + 0.03 * Math.min(e, 1 - x)})`,
+        opacity: 1 - x,
+        clipPath: e < 0.999 ? `inset(0 ${clipRight}% 0 0)` : undefined,
       }}
     >
       {children}
@@ -30,7 +31,7 @@ const Shell: React.FC<{ len: number; first: boolean; last: boolean; children: Re
   )
 }
 
-/** Cortina dorada rápida (wipe editorial de 10 frames) entre cambios de bloque para dar ritmo y energía. */
+/** Cortina dorada editorial rápida (10 frames) solo entre bloques principales. */
 const GoldWipe: React.FC = () => {
   const f = useCurrentFrame()
   const x = interpolate(f, [0, 5, 10], [-100, 0, 100], clamp)
@@ -42,7 +43,6 @@ const GoldWipe: React.FC = () => {
           inset: 0,
           background: C.ac,
           transform: `translateX(${x}%)`,
-          opacity: 0.92,
         }}
       />
     </AbsoluteFill>
@@ -57,7 +57,7 @@ const Progress: React.FC<{ total: number }> = ({ total }) => {
         position: 'absolute',
         left: 0,
         top: 0,
-        height: 5,
+        height: 4,
         width: `${(100 * f) / Math.max(1, total)}%`,
         background: C.ac,
         zIndex: 60,
@@ -77,12 +77,13 @@ export const MuroVideo: React.FC<{ plan: Plan; subs: LineaPlan[]; hasMusic: bool
         if (!Scene) return null
         const first = i === 0
         const last = i === scenes.length - 1
-        const from = first ? 0 : s.from - half
-        const len = s.dur + (first ? 0 : half) + (last ? 0 : half)
+        const from = first ? s.from : s.from - half
+        const end = last ? s.from + s.dur : s.from + s.dur + half
+        const len = Math.max(1, end - from)
         const lead = Math.round(lines[i].start * FPS) - from
         return (
           <Sequence key={s.id} from={from} durationInFrames={len} name={s.id}>
-            <Shell len={len} first={first} last={last}>
+            <Shell len={len} seamlessIn={first} seamlessOut={last}>
               <Scene dur={len} line={lines[i]} lead={lead} />
             </Shell>
           </Sequence>

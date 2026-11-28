@@ -686,249 +686,249 @@
    "pausa_despues": 0.6,
    "texto": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito, vio justo el alquiler como cuota y nos dio un ajuste clave: que colgar sea una elección genuina del local, nunca un favor.",
    "archivo": "voz/es/b03_laura.wav",
-   "duracion": 15.149,
-   "toma": 1,
-   "fidelidad": 0.938,
+   "duracion": 13.381,
+   "toma": 2,
+   "fidelidad": 0.926,
    "palabras": [
     {
      "w": "Salimos",
      "s": 0.0,
-     "e": 0.34
+     "e": 0.36
     },
     {
      "w": "a",
-     "s": 0.34,
-     "e": 0.48
+     "s": 0.36,
+     "e": 0.46
     },
     {
      "w": "validar",
-     "s": 0.48,
-     "e": 0.82
+     "s": 0.46,
+     "e": 0.76
     },
     {
      "w": "la",
-     "s": 0.82,
-     "e": 0.92
+     "s": 0.76,
+     "e": 0.84
     },
     {
      "w": "idea",
-     "s": 0.92,
-     "e": 1.1
+     "s": 0.84,
+     "e": 0.98
     },
     {
      "w": "con",
-     "s": 1.1,
-     "e": 1.3
+     "s": 0.98,
+     "e": 1.12
     },
     {
      "w": "Laura",
-     "s": 1.3,
-     "e": 1.5
+     "s": 1.12,
+     "e": 1.34
     },
     {
      "w": "Zapata,",
-     "s": 1.5,
-     "e": 1.98
+     "s": 1.34,
+     "e": 1.8
     },
     {
      "w": "artista",
-     "s": 2.26,
-     "e": 2.64
+     "s": 1.98,
+     "e": 2.34
     },
     {
      "w": "visual",
-     "s": 2.64,
-     "e": 2.96
+     "s": 2.34,
+     "e": 2.58
     },
     {
      "w": "con",
-     "s": 2.96,
-     "e": 3.18
+     "s": 2.58,
+     "e": 2.82
     },
     {
      "w": "taller",
-     "s": 3.18,
-     "e": 3.34
+     "s": 2.82,
+     "e": 2.96
     },
     {
      "w": "propio",
-     "s": 3.34,
-     "e": 3.64
+     "s": 2.96,
+     "e": 3.3
     },
     {
      "w": "en",
-     "s": 3.64,
-     "e": 3.76
+     "s": 3.3,
+     "e": 3.4
     },
     {
      "w": "Resistencia,",
-     "s": 3.76,
-     "e": 4.34
+     "s": 3.4,
+     "e": 4.0
     },
     {
      "w": "Chaco.",
-     "s": 4.5,
-     "e": 4.82
+     "s": 4.12,
+     "e": 4.46
     },
     {
      "w": "Nos",
-     "s": 5.54,
-     "e": 5.96
+     "s": 5.04,
+     "e": 5.32
     },
     {
      "w": "confirmó",
-     "s": 5.96,
-     "e": 6.4
+     "s": 5.32,
+     "e": 5.68
     },
     {
      "w": "cuánta",
-     "s": 6.4,
-     "e": 6.74
+     "s": 5.68,
+     "e": 5.94
     },
     {
      "w": "obra",
-     "s": 6.74,
-     "e": 6.86
+     "s": 5.94,
+     "e": 6.06
     },
     {
      "w": "terminada",
-     "s": 6.86,
-     "e": 7.32
+     "s": 6.06,
+     "e": 6.5
     },
     {
      "w": "queda",
-     "s": 7.32,
-     "e": 7.52
+     "s": 6.5,
+     "e": 6.68
     },
     {
      "w": "guardada",
-     "s": 7.52,
-     "e": 7.88
+     "s": 6.68,
+     "e": 7.0
     },
     {
      "w": "sin",
-     "s": 7.88,
-     "e": 8.06
+     "s": 7.0,
+     "e": 7.16
     },
     {
      "w": "circuito,",
-     "s": 8.06,
-     "e": 8.6
+     "s": 7.16,
+     "e": 7.68
     },
     {
      "w": "vio",
-     "s": 8.86,
-     "e": 9.02
+     "s": 7.84,
+     "e": 7.94
     },
     {
      "w": "justo",
-     "s": 9.02,
-     "e": 9.22
+     "s": 7.94,
+     "e": 8.16
     },
     {
      "w": "el",
-     "s": 9.22,
-     "e": 9.34
+     "s": 8.16,
+     "e": 8.26
     },
     {
      "w": "alquiler",
-     "s": 9.34,
-     "e": 9.64
+     "s": 8.26,
+     "e": 8.52
     },
     {
      "w": "como",
-     "s": 9.64,
-     "e": 9.86
+     "s": 8.52,
+     "e": 8.72
     },
     {
      "w": "cuota",
-     "s": 9.86,
-     "e": 10.22
+     "s": 8.72,
+     "e": 9.1
     },
     {
      "w": "y",
-     "s": 10.22,
-     "e": 10.76
+     "s": 9.1,
+     "e": 9.38
     },
     {
      "w": "nos",
-     "s": 10.76,
-     "e": 10.9
+     "s": 9.38,
+     "e": 9.48
     },
     {
      "w": "dio",
-     "s": 10.9,
-     "e": 11.02
+     "s": 9.48,
+     "e": 9.56
     },
     {
      "w": "un",
-     "s": 11.02,
-     "e": 11.12
+     "s": 9.56,
+     "e": 9.66
     },
     {
      "w": "ajuste",
-     "s": 11.12,
-     "e": 11.5
+     "s": 9.66,
+     "e": 9.98
     },
     {
      "w": "clave:",
-     "s": 11.5,
-     "e": 11.78
+     "s": 9.98,
+     "e": 10.28
     },
     {
      "w": "que",
-     "s": 12.0,
-     "e": 12.38
+     "s": 10.52,
+     "e": 10.86
     },
     {
      "w": "colgar",
-     "s": 12.38,
-     "e": 12.727
+     "s": 10.86,
+     "e": 11.127
     },
     {
      "w": "sea",
-     "s": 12.727,
-     "e": 12.9
+     "s": 11.127,
+     "e": 11.26
     },
     {
      "w": "una",
-     "s": 12.9,
-     "e": 13.0
+     "s": 11.26,
+     "e": 11.4
     },
     {
      "w": "elección",
-     "s": 13.0,
-     "e": 13.32
+     "s": 11.4,
+     "e": 11.7
     },
     {
      "w": "genuina",
-     "s": 13.32,
-     "e": 13.74
+     "s": 11.7,
+     "e": 12.04
     },
     {
      "w": "del",
-     "s": 13.74,
-     "e": 13.9
+     "s": 12.04,
+     "e": 12.16
     },
     {
      "w": "local,",
-     "s": 13.9,
-     "e": 14.18
+     "s": 12.16,
+     "e": 12.44
     },
     {
      "w": "nunca",
-     "s": 14.38,
-     "e": 14.64
+     "s": 12.68,
+     "e": 12.9
     },
     {
      "w": "un",
-     "s": 14.64,
-     "e": 14.8
+     "s": 12.9,
+     "e": 12.96
     },
     {
      "w": "favor.",
-     "s": 14.8,
-     "e": 15.02
+     "s": 12.96,
+     "e": 13.24
     }
    ]
   },
@@ -1574,8 +1574,8 @@
    "pausa_despues": 0.6,
    "texto": "Y si el espacio decide devolver la obra, el artista confirma que la recibió, el depósito regresa y esa exposición queda grabada para siempre en un currículum que nadie puede editar.",
    "archivo": "voz/es/b05_curriculum.wav",
-   "duracion": 9.537,
-   "toma": 2,
+   "duracion": 9.418,
+   "toma": 3,
    "fidelidad": 1.0,
    "palabras": [
     {
@@ -1586,152 +1586,152 @@
     {
      "w": "si",
      "s": 0.1,
-     "e": 0.22
+     "e": 0.2
     },
     {
      "w": "el",
-     "s": 0.22,
-     "e": 0.32
+     "s": 0.2,
+     "e": 0.3
     },
     {
      "w": "espacio",
-     "s": 0.32,
-     "e": 0.62
+     "s": 0.3,
+     "e": 0.58
     },
     {
      "w": "decide",
-     "s": 0.62,
-     "e": 0.96
+     "s": 0.58,
+     "e": 0.92
     },
     {
      "w": "devolver",
-     "s": 0.96,
-     "e": 1.32
+     "s": 0.92,
+     "e": 1.3
     },
     {
      "w": "la",
-     "s": 1.32,
-     "e": 1.44
+     "s": 1.3,
+     "e": 1.42
     },
     {
      "w": "obra,",
-     "s": 1.44,
-     "e": 1.68
+     "s": 1.42,
+     "e": 1.66
     },
     {
      "w": "el",
-     "s": 2.04,
-     "e": 2.38
+     "s": 1.98,
+     "e": 2.34
     },
     {
      "w": "artista",
-     "s": 2.38,
-     "e": 2.7
+     "s": 2.34,
+     "e": 2.68
     },
     {
      "w": "confirma",
-     "s": 2.7,
-     "e": 3.1
+     "s": 2.68,
+     "e": 3.16
     },
     {
      "w": "que",
-     "s": 3.1,
-     "e": 3.2
+     "s": 3.16,
+     "e": 3.28
     },
     {
      "w": "la",
-     "s": 3.2,
-     "e": 3.3
+     "s": 3.28,
+     "e": 3.38
     },
     {
      "w": "recibió,",
-     "s": 3.3,
-     "e": 3.76
+     "s": 3.38,
+     "e": 3.84
     },
     {
      "w": "el",
-     "s": 4.3,
-     "e": 4.66
+     "s": 4.18,
+     "e": 4.4
     },
     {
      "w": "depósito",
-     "s": 4.66,
-     "e": 5.08
+     "s": 4.4,
+     "e": 4.82
     },
     {
      "w": "regresa",
-     "s": 5.08,
-     "e": 5.6
+     "s": 4.82,
+     "e": 5.32
     },
     {
      "w": "y",
-     "s": 5.6,
-     "e": 6.18
+     "s": 5.32,
+     "e": 5.64
     },
     {
      "w": "esa",
-     "s": 6.18,
-     "e": 6.32
+     "s": 5.64,
+     "e": 5.8
     },
     {
      "w": "exposición",
-     "s": 6.32,
-     "e": 6.88
+     "s": 5.8,
+     "e": 6.38
     },
     {
      "w": "queda",
-     "s": 6.88,
-     "e": 7.1
+     "s": 6.38,
+     "e": 6.58
     },
     {
      "w": "grabada",
-     "s": 7.1,
-     "e": 7.42
+     "s": 6.58,
+     "e": 6.92
     },
     {
      "w": "para",
-     "s": 7.42,
-     "e": 7.56
+     "s": 6.92,
+     "e": 7.08
     },
     {
      "w": "siempre",
-     "s": 7.56,
-     "e": 7.84
+     "s": 7.08,
+     "e": 7.44
     },
     {
      "w": "en",
-     "s": 7.84,
-     "e": 8.02
+     "s": 7.44,
+     "e": 7.72
     },
     {
      "w": "un",
-     "s": 8.02,
-     "e": 8.14
+     "s": 7.72,
+     "e": 7.86
     },
     {
      "w": "currículum",
-     "s": 8.14,
-     "e": 8.58
+     "s": 7.86,
+     "e": 8.36
     },
     {
      "w": "que",
-     "s": 8.58,
-     "e": 8.7
+     "s": 8.36,
+     "e": 8.56
     },
     {
      "w": "nadie",
-     "s": 8.7,
-     "e": 8.88
+     "s": 8.56,
+     "e": 8.76
     },
     {
      "w": "puede",
-     "s": 8.88,
-     "e": 9.12
+     "s": 8.76,
+     "e": 8.98
     },
     {
      "w": "editar.",
-     "s": 9.12,
-     "e": 9.42
+     "s": 8.98,
+     "e": 9.32
     }
    ]
   },
@@ -1739,7 +1739,7 @@
    "id": "b06_evidencia",
    "bloque": "06",
    "pausa_despues": 0.4,
-   "texto": "Todo es verificable en nuestra sección de Evidencia y en Stellar Expert, con dos contratos en Testnet —demo y reloj real de 24 horas— y doce transacciones auditables.",
+   "texto": "Todo es verificable en nuestra sección de Evidencia y en Stellar Expert, con dos contratos en Testnet (demo y reloj real de 24 horas) y doce transacciones auditables.",
    "archivo": "voz/es/b06_evidencia.wav",
    "duracion": 8.266,
    "toma": 1,
@@ -1831,7 +1831,7 @@
      "e": 4.4
     },
     {
-     "w": "—demo",
+     "w": "(demo",
      "s": 4.62,
      "e": 4.8
     },
@@ -1861,7 +1861,7 @@
      "e": 5.84
     },
     {
-     "w": "horas—",
+     "w": "horas)",
      "s": 5.84,
      "e": 6.24
     },
@@ -1891,301 +1891,161 @@
    "id": "b06_arquitectura",
    "bloque": "06",
    "pausa_despues": 0.6,
-   "texto": "Elegimos Stellar porque sus comisiones de fracción de centavo hacen viable liquidar por día, guardando solo estados livianos on-chain sobre SAC/SEP-41 y Freighter. Contrastamos la arquitectura con Stellar Raven: descartamos Trustless Work porque su esquema por hitos y 0,3 % rompe el alquiler diario continuo, evitamos NFTs innecesarios y respaldamos el contrato con 41 tests y auditoría independiente.",
+   "texto": "Elegimos Stellar porque sus comisiones mínimas hacen posible cobrar por día. Armamos un contrato propio pensado para el alquiler diario, sin NFTs innecesarios, y lo validamos con pruebas y auditoría.",
    "archivo": "voz/es/b06_arquitectura.wav",
-   "duracion": 22.81,
-   "toma": 2,
-   "fidelidad": 0.885,
+   "duracion": 10.746,
+   "toma": 1,
+   "fidelidad": 0.967,
    "palabras": [
     {
      "w": "Elegimos",
      "s": 0.0,
-     "e": 0.46
+     "e": 0.44
     },
     {
      "w": "Stellar",
-     "s": 0.46,
-     "e": 0.86
+     "s": 0.44,
+     "e": 0.8
     },
     {
      "w": "porque",
-     "s": 0.86,
-     "e": 1.06
+     "s": 0.8,
+     "e": 1.0
     },
     {
      "w": "sus",
-     "s": 1.06,
-     "e": 1.24
+     "s": 1.0,
+     "e": 1.18
     },
     {
      "w": "comisiones",
-     "s": 1.24,
-     "e": 1.68
+     "s": 1.18,
+     "e": 1.6
     },
     {
-     "w": "de",
-     "s": 1.68,
-     "e": 1.76
-    },
-    {
-     "w": "fracción",
-     "s": 1.76,
-     "e": 2.06
-    },
-    {
-     "w": "de",
-     "s": 2.06,
-     "e": 2.18
-    },
-    {
-     "w": "centavo",
-     "s": 2.18,
-     "e": 2.56
+     "w": "mínimas",
+     "s": 1.6,
+     "e": 1.98
     },
     {
      "w": "hacen",
-     "s": 2.56,
-     "e": 2.86
+     "s": 1.98,
+     "e": 2.32
     },
     {
-     "w": "viable",
-     "s": 2.86,
-     "e": 3.08
+     "w": "posible",
+     "s": 2.32,
+     "e": 2.66
     },
     {
-     "w": "liquidar",
-     "s": 3.08,
-     "e": 3.54
-    },
-    {
-     "w": "por",
-     "s": 3.54,
-     "e": 3.7
-    },
-    {
-     "w": "día,",
-     "s": 3.7,
-     "e": 3.94
-    },
-    {
-     "w": "guardando",
-     "s": 4.34,
-     "e": 4.9
-    },
-    {
-     "w": "solo",
-     "s": 4.9,
-     "e": 5.12
-    },
-    {
-     "w": "estados",
-     "s": 5.12,
-     "e": 5.44
-    },
-    {
-     "w": "livianos",
-     "s": 5.44,
-     "e": 5.84
-    },
-    {
-     "w": "on-chain",
-     "s": 5.84,
-     "e": 6.26
-    },
-    {
-     "w": "sobre",
-     "s": 6.26,
-     "e": 6.48
-    },
-    {
-     "w": "SAC/SEP-41",
-     "s": 6.48,
-     "e": 7.4
-    },
-    {
-     "w": "y",
-     "s": 7.4,
-     "e": 7.86
-    },
-    {
-     "w": "Freighter.",
-     "s": 7.86,
-     "e": 8.22
-    },
-    {
-     "w": "Contrastamos",
-     "s": 8.94,
-     "e": 9.5
-    },
-    {
-     "w": "la",
-     "s": 9.5,
-     "e": 9.6
-    },
-    {
-     "w": "arquitectura",
-     "s": 9.6,
-     "e": 10.08
-    },
-    {
-     "w": "con",
-     "s": 10.08,
-     "e": 10.26
-    },
-    {
-     "w": "Stellar",
-     "s": 10.26,
-     "e": 10.61
-    },
-    {
-     "w": "Raven:",
-     "s": 10.61,
-     "e": 10.86
-    },
-    {
-     "w": "descartamos",
-     "s": 11.24,
-     "e": 11.88
-    },
-    {
-     "w": "Trustless",
-     "s": 11.88,
-     "e": 12.365
-    },
-    {
-     "w": "Work",
-     "s": 12.365,
-     "e": 12.58
-    },
-    {
-     "w": "porque",
-     "s": 12.58,
-     "e": 12.9
-    },
-    {
-     "w": "su",
-     "s": 12.9,
-     "e": 13.08
-    },
-    {
-     "w": "esquema",
-     "s": 13.08,
-     "e": 13.34
+     "w": "cobrar",
+     "s": 2.66,
+     "e": 2.98
     },
     {
      "w": "por",
-     "s": 13.34,
-     "e": 13.54
+     "s": 2.98,
+     "e": 3.16
     },
     {
-     "w": "hitos",
-     "s": 13.54,
-     "e": 13.84
+     "w": "día.",
+     "s": 3.16,
+     "e": 3.36
     },
     {
-     "w": "y",
-     "s": 13.84,
-     "e": 14.02
+     "w": "Armamos",
+     "s": 4.12,
+     "e": 4.8
     },
     {
-     "w": "0,3",
-     "s": 14.02,
-     "e": 14.83
-    },
-    {
-     "w": "%",
-     "s": 14.83,
-     "e": 15.1
-    },
-    {
-     "w": "rompe",
-     "s": 15.1,
-     "e": 15.7
-    },
-    {
-     "w": "el",
-     "s": 15.7,
-     "e": 15.78
-    },
-    {
-     "w": "alquiler",
-     "s": 15.78,
-     "e": 16.1
-    },
-    {
-     "w": "diario",
-     "s": 16.1,
-     "e": 16.36
-    },
-    {
-     "w": "continuo,",
-     "s": 16.36,
-     "e": 16.88
-    },
-    {
-     "w": "evitamos",
-     "s": 17.3,
-     "e": 17.94
-    },
-    {
-     "w": "NFTs",
-     "s": 17.94,
-     "e": 18.5
-    },
-    {
-     "w": "innecesarios",
-     "s": 18.5,
-     "e": 19.32
-    },
-    {
-     "w": "y",
-     "s": 19.32,
-     "e": 19.54
-    },
-    {
-     "w": "respaldamos",
-     "s": 19.54,
-     "e": 20.04
-    },
-    {
-     "w": "el",
-     "s": 20.04,
-     "e": 20.18
+     "w": "un",
+     "s": 4.8,
+     "e": 4.94
     },
     {
      "w": "contrato",
-     "s": 20.18,
-     "e": 20.56
+     "s": 4.94,
+     "e": 5.3
     },
     {
-     "w": "con",
-     "s": 20.56,
-     "e": 20.7
+     "w": "propio",
+     "s": 5.3,
+     "e": 5.62
     },
     {
-     "w": "41",
-     "s": 20.7,
-     "e": 21.16
+     "w": "pensado",
+     "s": 5.62,
+     "e": 6.0
     },
     {
-     "w": "tests",
-     "s": 21.16,
-     "e": 21.52
+     "w": "para",
+     "s": 6.0,
+     "e": 6.18
+    },
+    {
+     "w": "el",
+     "s": 6.18,
+     "e": 6.32
+    },
+    {
+     "w": "alquiler",
+     "s": 6.32,
+     "e": 6.58
+    },
+    {
+     "w": "diario,",
+     "s": 6.58,
+     "e": 7.0
+    },
+    {
+     "w": "sin",
+     "s": 7.0,
+     "e": 7.34
+    },
+    {
+     "w": "NFTs",
+     "s": 7.34,
+     "e": 7.88
+    },
+    {
+     "w": "innecesarios,",
+     "s": 7.88,
+     "e": 8.54
     },
     {
      "w": "y",
-     "s": 21.52,
-     "e": 21.72
+     "s": 8.54,
+     "e": 9.14
     },
     {
-     "w": "auditoría",
-     "s": 21.72,
-     "e": 22.12
+     "w": "lo",
+     "s": 9.14,
+     "e": 9.24
     },
     {
-     "w": "independiente.",
-     "s": 22.12,
-     "e": 22.68
+     "w": "validamos",
+     "s": 9.24,
+     "e": 9.62
+    },
+    {
+     "w": "con",
+     "s": 9.62,
+     "e": 9.8
+    },
+    {
+     "w": "pruebas",
+     "s": 9.8,
+     "e": 10.08
+    },
+    {
+     "w": "y",
+     "s": 10.08,
+     "e": 10.18
+    },
+    {
+     "w": "auditoría.",
+     "s": 10.18,
+     "e": 10.64
     }
    ]
   },
@@ -2195,9 +2055,9 @@
    "pausa_despues": 0.0,
    "texto": "Hoy el contrato cobra cero comisión; hacia producción el modelo se sostiene con un uno o dos por ciento solo cuando una obra se vende, más servicios físicos para espacios. Somos Muro. La obra cobra por día. Si se enamoran, es suya.",
    "archivo": "voz/es/b07_cierre.wav",
-   "duracion": 12.088,
-   "toma": 2,
-   "fidelidad": 0.878,
+   "duracion": 13.625,
+   "toma": 3,
+   "fidelidad": 0.927,
    "palabras": [
     {
      "w": "Hoy",
@@ -2212,202 +2072,202 @@
     {
      "w": "contrato",
      "s": 0.28,
-     "e": 0.62
+     "e": 0.56
     },
     {
      "w": "cobra",
-     "s": 0.62,
-     "e": 0.88
+     "s": 0.56,
+     "e": 0.8
     },
     {
      "w": "cero",
-     "s": 0.88,
-     "e": 1.12
+     "s": 0.8,
+     "e": 1.04
     },
     {
      "w": "comisión;",
-     "s": 1.12,
-     "e": 1.54
+     "s": 1.04,
+     "e": 1.48
     },
     {
      "w": "hacia",
-     "s": 1.7,
-     "e": 1.88
+     "s": 1.76,
+     "e": 2.12
     },
     {
      "w": "producción",
-     "s": 1.88,
-     "e": 2.3
+     "s": 2.12,
+     "e": 2.42
     },
     {
      "w": "el",
-     "s": 2.58,
-     "e": 2.7
+     "s": 2.5,
+     "e": 2.66
     },
     {
      "w": "modelo",
-     "s": 2.7,
-     "e": 2.92
+     "s": 2.66,
+     "e": 2.9
     },
     {
      "w": "se",
-     "s": 2.92,
+     "s": 2.9,
      "e": 3.08
     },
     {
      "w": "sostiene",
      "s": 3.08,
-     "e": 3.42
+     "e": 3.44
     },
     {
      "w": "con",
-     "s": 3.42,
-     "e": 3.58
+     "s": 3.44,
+     "e": 3.6
     },
     {
      "w": "un",
-     "s": 3.58,
-     "e": 3.84
+     "s": 3.6,
+     "e": 3.76
     },
     {
      "w": "uno",
-     "s": 3.84,
-     "e": 4.16
+     "s": 3.76,
+     "e": 3.9
     },
     {
      "w": "o",
-     "s": 4.16,
-     "e": 4.24
+     "s": 3.9,
+     "e": 4.0
     },
     {
      "w": "dos",
-     "s": 4.24,
-     "e": 4.355
+     "s": 4.0,
+     "e": 4.13
     },
     {
      "w": "por",
-     "s": 4.355,
-     "e": 4.47
+     "s": 4.13,
+     "e": 4.26
     },
     {
      "w": "ciento",
-     "s": 4.47,
-     "e": 4.7
+     "s": 4.26,
+     "e": 4.52
     },
     {
      "w": "solo",
-     "s": 4.7,
-     "e": 5.08
+     "s": 4.52,
+     "e": 4.86
     },
     {
      "w": "cuando",
-     "s": 5.08,
-     "e": 5.42
+     "s": 4.86,
+     "e": 5.1
     },
     {
      "w": "una",
-     "s": 5.42,
-     "e": 5.56
+     "s": 5.1,
+     "e": 5.24
     },
     {
      "w": "obra",
-     "s": 5.56,
-     "e": 5.7
+     "s": 5.24,
+     "e": 5.4
     },
     {
      "w": "se",
-     "s": 5.7,
-     "e": 5.88
+     "s": 5.4,
+     "e": 5.58
     },
     {
      "w": "vende,",
-     "s": 5.88,
-     "e": 6.18
+     "s": 5.58,
+     "e": 5.84
     },
     {
      "w": "más",
-     "s": 6.34,
-     "e": 6.54
+     "s": 6.06,
+     "e": 6.44
     },
     {
      "w": "servicios",
-     "s": 6.54,
-     "e": 6.86
+     "s": 6.44,
+     "e": 6.74
     },
     {
      "w": "físicos",
-     "s": 6.86,
-     "e": 7.24
+     "s": 6.74,
+     "e": 7.12
     },
     {
      "w": "para",
-     "s": 7.24,
-     "e": 7.42
+     "s": 7.12,
+     "e": 7.3
     },
     {
      "w": "espacios.",
-     "s": 7.42,
-     "e": 7.92
+     "s": 7.3,
+     "e": 7.76
     },
     {
      "w": "Somos",
-     "s": 8.06,
-     "e": 8.4
+     "s": 7.88,
+     "e": 8.22
     },
     {
      "w": "Muro.",
-     "s": 8.4,
-     "e": 8.64
+     "s": 8.22,
+     "e": 8.44
     },
     {
      "w": "La",
-     "s": 8.96,
-     "e": 9.36
+     "s": 8.9,
+     "e": 9.38
     },
     {
      "w": "obra",
-     "s": 9.36,
-     "e": 9.52
+     "s": 9.38,
+     "e": 9.58
     },
     {
      "w": "cobra",
-     "s": 9.52,
-     "e": 9.76
+     "s": 9.58,
+     "e": 9.82
     },
     {
      "w": "por",
-     "s": 9.76,
-     "e": 9.96
+     "s": 9.82,
+     "e": 10.0
     },
     {
      "w": "día.",
-     "s": 9.96,
-     "e": 10.18
+     "s": 10.0,
+     "e": 10.22
     },
     {
      "w": "Si",
-     "s": 10.48,
-     "e": 10.88
+     "s": 12.0,
+     "e": 12.48
     },
     {
      "w": "se",
-     "s": 10.88,
-     "e": 10.98
+     "s": 12.48,
+     "e": 12.6
     },
     {
      "w": "enamoran,",
-     "s": 10.98,
-     "e": 11.42
+     "s": 12.6,
+     "e": 13.02
     },
     {
      "w": "es",
-     "s": 11.5,
-     "e": 11.72
+     "s": 13.06,
+     "e": 13.26
     },
     {
      "w": "suya.",
-     "s": 11.72,
-     "e": 11.98
+     "s": 13.26,
+     "e": 13.54
     }
    ]
   }

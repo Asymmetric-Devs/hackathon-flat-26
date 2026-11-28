@@ -47,8 +47,8 @@
         "id": "b03_laura",
         "bloque": "03",
         "pausa_despues": 0.6,
-        "texto": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito, vio justo el alquiler como cuota y nos dio un ajuste clave: que colgar sea una elección genuina del local, nunca un favor.",
-        "habla": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito, vio justo el alquiler como cuota y nos dio un ajuste clave: que colgar sea una elección genuina del local, nunca un favor."
+        "texto": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito y vio justo que el alquiler funcione como cuota.",
+        "habla": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito y vio justo que el alquiler funcione como cuota."
       },
       {
         "id": "b04_publicar",
@@ -82,15 +82,15 @@
         "id": "b06_evidencia",
         "bloque": "06",
         "pausa_despues": 0.4,
-        "texto": "Todo es verificable en nuestra sección de Evidencia y en Stellar Expert, con dos contratos en Testnet —demo y reloj real de 24 horas— y doce transacciones auditables.",
-        "habla": "Todo es verificable en nuestra sección de Evidencia y en Estelar Expert, con dos contratos en Testnet, demo y reloj real de veinticuatro horas, y doce transacciones auditables."
+        "texto": "Todo queda comprobable en nuestra sección de Evidencia y en Stellar Expert.",
+        "habla": "Todo queda comprobable en nuestra sección de Evidencia y en Estelar Expert."
       },
       {
         "id": "b06_arquitectura",
         "bloque": "06",
         "pausa_despues": 0.6,
-        "texto": "Elegimos Stellar porque sus comisiones de fracción de centavo hacen viable liquidar por día, guardando solo estados livianos on-chain sobre SAC/SEP-41 y Freighter. Contrastamos la arquitectura con Stellar Raven: descartamos Trustless Work porque su esquema por hitos y 0,3 % rompe el alquiler diario continuo, evitamos NFTs innecesarios y respaldamos el contrato con 41 tests y auditoría independiente.",
-        "habla": "Elegimos Estelar porque sus comisiones de fracción de centavo hacen viable liquidar por día, guardando solo estados livianos en cadena sobre sac, sep cuarenta y uno y Freiter. Contrastamos la arquitectura con Estelar Reiven: descartamos Trasles Uork porque su esquema por hitos y cero coma tres por ciento rompe el alquiler diario continuo, evitamos ene efe tes innecesarios y respaldamos el contrato con cuarenta y un tests y auditoría independiente."
+        "texto": "Elegimos Stellar porque sus comisiones mínimas hacen posible cobrar por día. Armamos un contrato propio pensado para el alquiler diario, sin NFTs innecesarios, y lo validamos con pruebas y auditoría.",
+        "habla": "Elegimos Estelar porque sus comisiones mínimas hacen posible cobrar por día. Armamos un contrato propio pensado para el alquiler diario, sin ene efe tes innecesarios, y lo validamos con pruebas y auditoría."
       },
       {
         "id": "b07_cierre",
