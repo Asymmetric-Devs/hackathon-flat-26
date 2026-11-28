@@ -1008,20 +1008,16 @@ const B05Curriculum: React.FC<SceneProps> = ({ dur, line, lead }) => {
   )
 }
 
-// ================================================================== BLOQUE 06 · EVIDENCIA + ARQUITECTURA
-const B06Evidencia: React.FC<SceneProps> = ({ dur, line, lead }) => {
+// ================================================================== BLOQUE 06 · STELLAR EXPERT + ARQUITECTURA
+const B06Evidencia: React.FC<SceneProps> = ({ dur }) => {
   const { f } = useScene()
-  const cut = wordFrame(line, lead, /Expert/i, 0.45, dur)
-  if (f < cut) {
-    return (
-      <AbsoluteFill style={{ background: C.asfalto }}>
-        <Img src={staticFile('capturas/evidencia.png')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-      </AbsoluteFill>
-    )
-  }
+  const sc = interpolate(f, [0, dur], [1.0, 1.035], clamp)
   return (
-    <FramedStage start={cut} dark>
-      <Img src={staticFile('capturas/stellar_expert.png')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+    <FramedStage start={0} dark>
+      <Img
+        src={staticFile('capturas/stellar_expert.png')}
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${sc})` }}
+      />
     </FramedStage>
   )
 }

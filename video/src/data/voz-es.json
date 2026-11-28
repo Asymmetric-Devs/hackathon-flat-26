@@ -6,16 +6,16 @@
   {
    "id": "b01_gancho",
    "bloque": "01",
-   "pausa_despues": 1.0,
+   "pausa_despues": 1,
    "texto": "Imaginá una obra colgada hace un mes en la pared de un bar o una bodega. ¿Cuánto cobró su artista?",
    "archivo": "voz/es/b01_gancho.wav",
    "duracion": 4.742,
    "toma": 1,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Imaginá",
-     "s": 0.0,
+     "s": 0,
      "e": 0.4
     },
     {
@@ -91,16 +91,16 @@
     {
      "w": "bodega.",
      "s": 2.66,
-     "e": 3.0
+     "e": 3
     },
     {
      "w": "¿Cuánto",
      "s": 3.68,
-     "e": 4.0
+     "e": 4
     },
     {
      "w": "cobró",
-     "s": 4.0,
+     "s": 4,
      "e": 4.2
     },
     {
@@ -127,7 +127,7 @@
    "palabras": [
     {
      "w": "Nada.",
-     "s": 0.0,
+     "s": 0,
      "e": 0.26
     },
     {
@@ -158,7 +158,7 @@
     {
      "w": "contrato,",
      "s": 1.58,
-     "e": 2.0
+     "e": 2
     },
     {
      "w": "ni",
@@ -200,11 +200,11 @@
    "archivo": "voz/es/b01_muro.wav",
    "duracion": 4.535,
    "toma": 2,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Eso",
-     "s": 0.0,
+     "s": 0,
      "e": 0.2
     },
     {
@@ -287,11 +287,11 @@
    "archivo": "voz/es/b02_tres_numeros.wav",
    "duracion": 6.578,
    "toma": 2,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "En",
-     "s": 0.0,
+     "s": 0,
      "e": 0.18
     },
     {
@@ -404,11 +404,11 @@
    "archivo": "voz/es/b02_colgar.wav",
    "duracion": 6.593,
    "toma": 1,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Cuando",
-     "s": 0.0,
+     "s": 0,
      "e": 0.26
     },
     {
@@ -424,11 +424,11 @@
     {
      "w": "una",
      "s": 0.88,
-     "e": 1.0
+     "e": 1
     },
     {
      "w": "bodega",
-     "s": 1.0,
+     "s": 1,
      "e": 1.38
     },
     {
@@ -526,11 +526,11 @@
    "archivo": "voz/es/b02_cuotas.wav",
    "duracion": 9.196,
    "toma": 1,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Cada",
-     "s": 0.0,
+     "s": 0,
      "e": 0.22
     },
     {
@@ -666,7 +666,7 @@
     {
      "w": "arte.",
      "s": 7.76,
-     "e": 8.0
+     "e": 8
     },
     {
      "w": "Hasta",
@@ -684,15 +684,15 @@
    "id": "b03_laura",
    "bloque": "03",
    "pausa_despues": 0.6,
-   "texto": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito, vio justo el alquiler como cuota y nos dio un ajuste clave: que colgar sea una elección genuina del local, nunca un favor.",
+   "texto": "Salimos a validar la idea con Laura Zapata, artista visual con taller propio en Resistencia, Chaco. Nos confirmó cuánta obra terminada queda guardada sin circuito y vio justo el alquiler como cuota.",
    "archivo": "voz/es/b03_laura.wav",
-   "duracion": 13.381,
+   "duracion": 9.12,
    "toma": 2,
    "fidelidad": 0.926,
    "palabras": [
     {
      "w": "Salimos",
-     "s": 0.0,
+     "s": 0,
      "e": 0.36
     },
     {
@@ -763,7 +763,7 @@
     {
      "w": "Resistencia,",
      "s": 3.4,
-     "e": 4.0
+     "e": 4
     },
     {
      "w": "Chaco.",
@@ -803,11 +803,11 @@
     {
      "w": "guardada",
      "s": 6.68,
-     "e": 7.0
+     "e": 7
     },
     {
      "w": "sin",
-     "s": 7.0,
+     "s": 7,
      "e": 7.16
     },
     {
@@ -841,94 +841,9 @@
      "e": 8.72
     },
     {
-     "w": "cuota",
+     "w": "cuota.",
      "s": 8.72,
      "e": 9.1
-    },
-    {
-     "w": "y",
-     "s": 9.1,
-     "e": 9.38
-    },
-    {
-     "w": "nos",
-     "s": 9.38,
-     "e": 9.48
-    },
-    {
-     "w": "dio",
-     "s": 9.48,
-     "e": 9.56
-    },
-    {
-     "w": "un",
-     "s": 9.56,
-     "e": 9.66
-    },
-    {
-     "w": "ajuste",
-     "s": 9.66,
-     "e": 9.98
-    },
-    {
-     "w": "clave:",
-     "s": 9.98,
-     "e": 10.28
-    },
-    {
-     "w": "que",
-     "s": 10.52,
-     "e": 10.86
-    },
-    {
-     "w": "colgar",
-     "s": 10.86,
-     "e": 11.127
-    },
-    {
-     "w": "sea",
-     "s": 11.127,
-     "e": 11.26
-    },
-    {
-     "w": "una",
-     "s": 11.26,
-     "e": 11.4
-    },
-    {
-     "w": "elección",
-     "s": 11.4,
-     "e": 11.7
-    },
-    {
-     "w": "genuina",
-     "s": 11.7,
-     "e": 12.04
-    },
-    {
-     "w": "del",
-     "s": 12.04,
-     "e": 12.16
-    },
-    {
-     "w": "local,",
-     "s": 12.16,
-     "e": 12.44
-    },
-    {
-     "w": "nunca",
-     "s": 12.68,
-     "e": 12.9
-    },
-    {
-     "w": "un",
-     "s": 12.9,
-     "e": 12.96
-    },
-    {
-     "w": "favor.",
-     "s": 12.96,
-     "e": 13.24
     }
    ]
   },
@@ -944,7 +859,7 @@
    "palabras": [
     {
      "w": "Veámoslo",
-     "s": 0.0,
+     "s": 0,
      "e": 0.44
     },
     {
@@ -1085,11 +1000,11 @@
     {
      "w": "tiempo",
      "s": 8.8,
-     "e": 9.0
+     "e": 9
     },
     {
      "w": "real",
-     "s": 9.0,
+     "s": 9,
      "e": 9.26
     },
     {
@@ -1121,7 +1036,7 @@
    "palabras": [
     {
      "w": "Al",
-     "s": 0.0,
+     "s": 0,
      "e": 0.16
     },
     {
@@ -1317,11 +1232,11 @@
     {
      "w": "y",
      "s": 10.78,
-     "e": 11.0
+     "e": 11
     },
     {
      "w": "baja",
-     "s": 11.0,
+     "s": 11,
      "e": 11.16
     },
     {
@@ -1354,11 +1269,11 @@
    "archivo": "voz/es/b05_cartela.wav",
    "duracion": 11.975,
    "toma": 1,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Junto",
-     "s": 0.0,
+     "s": 0,
      "e": 0.32
     },
     {
@@ -1404,11 +1319,11 @@
     {
      "w": "lista",
      "s": 2.52,
-     "e": 3.0
+     "e": 3
     },
     {
      "w": "para",
-     "s": 3.0,
+     "s": 3,
      "e": 3.18
     },
     {
@@ -1576,11 +1491,11 @@
    "archivo": "voz/es/b05_curriculum.wav",
    "duracion": 9.418,
    "toma": 3,
-   "fidelidad": 1.0,
+   "fidelidad": 1,
    "palabras": [
     {
      "w": "Y",
-     "s": 0.0,
+     "s": 0,
      "e": 0.1
     },
     {
@@ -1739,15 +1654,15 @@
    "id": "b06_evidencia",
    "bloque": "06",
    "pausa_despues": 0.4,
-   "texto": "Todo es verificable en nuestra sección de Evidencia y en Stellar Expert, con dos contratos en Testnet (demo y reloj real de 24 horas) y doce transacciones auditables.",
+   "texto": "Todo es verificable en Stellar Expert.",
    "archivo": "voz/es/b06_evidencia.wav",
-   "duracion": 8.266,
+   "duracion": 1.55,
    "toma": 1,
    "fidelidad": 0.964,
    "palabras": [
     {
      "w": "Todo",
-     "s": 0.0,
+     "s": 0,
      "e": 0.16
     },
     {
@@ -1762,128 +1677,18 @@
     },
     {
      "w": "en",
-     "s": 0.72,
-     "e": 0.84
-    },
-    {
-     "w": "nuestra",
-     "s": 0.84,
-     "e": 1.02
-    },
-    {
-     "w": "sección",
-     "s": 1.02,
-     "e": 1.34
-    },
-    {
-     "w": "de",
-     "s": 1.34,
-     "e": 1.44
-    },
-    {
-     "w": "Evidencia",
-     "s": 1.44,
-     "e": 1.82
-    },
-    {
-     "w": "y",
-     "s": 1.82,
-     "e": 1.94
-    },
-    {
-     "w": "en",
-     "s": 1.94,
-     "e": 2.04
+     "s": 0.75,
+     "e": 0.85
     },
     {
      "w": "Stellar",
-     "s": 2.04,
-     "e": 2.34
+     "s": 0.85,
+     "e": 1.15
     },
     {
-     "w": "Expert,",
-     "s": 2.34,
-     "e": 2.6
-    },
-    {
-     "w": "con",
-     "s": 2.92,
-     "e": 3.32
-    },
-    {
-     "w": "dos",
-     "s": 3.32,
-     "e": 3.42
-    },
-    {
-     "w": "contratos",
-     "s": 3.42,
-     "e": 3.86
-    },
-    {
-     "w": "en",
-     "s": 3.86,
-     "e": 4.02
-    },
-    {
-     "w": "Testnet",
-     "s": 4.02,
-     "e": 4.4
-    },
-    {
-     "w": "(demo",
-     "s": 4.62,
-     "e": 4.8
-    },
-    {
-     "w": "y",
-     "s": 4.8,
-     "e": 4.92
-    },
-    {
-     "w": "reloj",
-     "s": 4.92,
-     "e": 5.2
-    },
-    {
-     "w": "real",
-     "s": 5.2,
-     "e": 5.42
-    },
-    {
-     "w": "de",
-     "s": 5.42,
-     "e": 5.54
-    },
-    {
-     "w": "24",
-     "s": 5.54,
-     "e": 5.84
-    },
-    {
-     "w": "horas)",
-     "s": 5.84,
-     "e": 6.24
-    },
-    {
-     "w": "y",
-     "s": 6.46,
-     "e": 6.8
-    },
-    {
-     "w": "doce",
-     "s": 6.8,
-     "e": 6.98
-    },
-    {
-     "w": "transacciones",
-     "s": 6.98,
-     "e": 7.54
-    },
-    {
-     "w": "auditables.",
-     "s": 7.54,
-     "e": 8.08
+     "w": "Expert.",
+     "s": 1.15,
+     "e": 1.45
     }
    ]
   },
@@ -1899,7 +1704,7 @@
    "palabras": [
     {
      "w": "Elegimos",
-     "s": 0.0,
+     "s": 0,
      "e": 0.44
     },
     {
@@ -1910,11 +1715,11 @@
     {
      "w": "porque",
      "s": 0.8,
-     "e": 1.0
+     "e": 1
     },
     {
      "w": "sus",
-     "s": 1.0,
+     "s": 1,
      "e": 1.18
     },
     {
@@ -1975,11 +1780,11 @@
     {
      "w": "pensado",
      "s": 5.62,
-     "e": 6.0
+     "e": 6
     },
     {
      "w": "para",
-     "s": 6.0,
+     "s": 6,
      "e": 6.18
     },
     {
@@ -1995,11 +1800,11 @@
     {
      "w": "diario,",
      "s": 6.58,
-     "e": 7.0
+     "e": 7
     },
     {
      "w": "sin",
-     "s": 7.0,
+     "s": 7,
      "e": 7.34
     },
     {
@@ -2052,7 +1857,7 @@
   {
    "id": "b07_cierre",
    "bloque": "07",
-   "pausa_despues": 0.0,
+   "pausa_despues": 0,
    "texto": "Hoy el contrato cobra cero comisión; hacia producción el modelo se sostiene con un uno o dos por ciento solo cuando una obra se vende, más servicios físicos para espacios. Somos Muro. La obra cobra por día. Si se enamoran, es suya.",
    "archivo": "voz/es/b07_cierre.wav",
    "duracion": 13.625,
@@ -2061,7 +1866,7 @@
    "palabras": [
     {
      "w": "Hoy",
-     "s": 0.0,
+     "s": 0,
      "e": 0.16
     },
     {
@@ -2137,11 +1942,11 @@
     {
      "w": "o",
      "s": 3.9,
-     "e": 4.0
+     "e": 4
     },
     {
      "w": "dos",
-     "s": 4.0,
+     "s": 4,
      "e": 4.13
     },
     {
@@ -2237,16 +2042,16 @@
     {
      "w": "por",
      "s": 9.82,
-     "e": 10.0
+     "e": 10
     },
     {
      "w": "día.",
-     "s": 10.0,
+     "s": 10,
      "e": 10.22
     },
     {
      "w": "Si",
-     "s": 12.0,
+     "s": 12,
      "e": 12.48
     },
     {
